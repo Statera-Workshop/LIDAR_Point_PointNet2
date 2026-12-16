@@ -1,0 +1,17 @@
+{
+ "name": "pts_pointnet2",
+ "group": "POINT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above chance",
+ "metric": "val accuracy",
+ "value": 0.9912,
+ "chance": 0.813,
+ "first10_loss": 0.42071,
+ "last10_loss": 0.04382,
+ "gpu_h": 0.015,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-16 16:17",
+ "notes": "chance = majority-class rate of the val split; train 17487 / val 8741 objects; steps 4000"
+}
